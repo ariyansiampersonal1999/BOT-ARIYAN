@@ -18,15 +18,15 @@
     "ignoreCommand": []
   },
 "adminBot": [
-    "100003746130914"
+    "61593890013805"
   ],
   "whiteListMode": {
     "enable": false,
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "ARIYAN X",
-  "prefix": ".",
+  "nickNameBot": "Alya Chan",
+  "prefix": ",",
   "database": {
     "type": "sqlite",
     "uriMongodb": "",
