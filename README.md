@@ -36,7 +36,7 @@ SIAM BOT V1 is a modern Messenger Chat Bot built with Node.js for speed, stabili
 ## 👨‍💻 Developer Information
 
 <div align="center">
-  <img src="https://i.imgur.com/D2vZKY3.jpeg" width="150" style="border-radius:50%;" alt="SIAM">
+  <img src="https://i.imgur.com/OFXxWFF.jpeg" width="150" style="border-radius:50%;" alt="SIAM">
 </div>
 
 <br>
@@ -65,7 +65,7 @@ SIAM BOT V1 is a modern Messenger Chat Bot built with Node.js for speed, stabili
 
 <div align="center">
 
-[![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100092436852552)
+[![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/HACK3R313)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ariyansiampersonal1999)
 
